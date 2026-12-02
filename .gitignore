@@ -1,4 +1,10 @@
-Module 1/.env
+# =====================================
+# Environment variables and secrets
+# =====================================
+.env
+.env.*
+!.env.example
+
 # Virtual environments
 venv/
 .venv/
@@ -9,36 +15,11 @@ venv/
 __pycache__/
 *.py[cod]
 *.pyo
-
-# Environment variables and secrets
-.env
-.env.*
-!.env.example
 
 # IDE files
 .vscode/
 
 # System files
-.DS_Store
-Thumbs.db
-# Virtual environments
-venv/
-.venv/
-**/venv/
-**/.venv/
-
-# Python cache
-__pycache__/
-*.py[cod]
-*.pyo
-
-# Environment variables
-.env
-.env.*
-!.env.example
-
-# IDE and system files
-.vscode/
 .DS_Store
 Thumbs.db
 
